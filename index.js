@@ -21,5 +21,5 @@ prev.onclick = () => {
 console.log(count);
 window.addEventListener('DOMContentLoaded', () => {
   const audio = document.getElementById('bg-music');
-  audio.volume = 1.5;
+  audio.volume = 1.0;
 });
